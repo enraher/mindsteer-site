@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T02:24:27.252Z",
-  "verifiedDate": "2026-12-02",
+  "generatedAt": "2026-12-03T07:15:17.339Z",
+  "verifiedDate": "2026-12-03",
   "referenceCountry": "es",
-  "signature": "4c4811cb7398a65f43f737a7cd637eaff4a5bb33e6889b06281b78f3af2d8c2d",
+  "signature": "cbb0c68a68bce7522b23ed94b9938b17884126112adeeb0720ea2294cce5af8b",
   "sources": [
     {
       "developerId": "8192983551091354439",
@@ -133,6 +133,27 @@
       "developerId": "4898984495339363497"
     },
     {
+      "packageName": "com.enrasoft.printyourtshirt",
+      "title": "PrintIT: Custom T-Shirt Maker",
+      "titles": {
+        "en": "PrintIT: Custom T-Shirt Maker",
+        "es": "Imprime a tu gusto: camisetas",
+        "de": "Imprime a tu gusto: camisetas",
+        "fr": "PrintIT : t-shirt personnalisé",
+        "it": "Imprime a tu gusto: camisetas",
+        "pt": "Imprime a tu gusto: camisetas",
+        "nl": "Imprime a tu gusto: camisetas",
+        "el": "Imprime a tu gusto: camisetas",
+        "pl": "Imprime a tu gusto: camisetas",
+        "ru": "Imprime a tu gusto: camisetas",
+        "ja": "PrintIT：オリジナルTシャツ作成",
+        "ko": "Imprime a tu gusto: camisetas"
+      },
+      "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha35axMKbGcqVgp0jtfF9r247KUszZgf1XbrT_0zUtVUGlwjF2Hx7abdtLVFoAUv_lUJN_XuKlJnDvhHEVN5g9CjfTzVoU",
+      "playUrl": "https://play.google.com/store/apps/details?id=com.enrasoft.printyourtshirt",
+      "developerId": "4898984495339363497"
+    },
+    {
       "packageName": "com.enrasoft.questions.quiz.pro",
       "title": "6 of 6: General Knowledge Quiz",
       "titles": {
@@ -172,27 +193,6 @@
       },
       "iconUrl": "https://play-lh.googleusercontent.com/L0EzLcdDX0ue28RtNHJL8Xzp4EW62sGXr7AkTbKA3xW07HvZfxvLZAkAY08nTtNZI0ulQj7sKYzpeRdJ6gFS2ms",
       "playUrl": "https://play.google.com/store/apps/details?id=com.enrasoft.star.brain.quiz.pro",
-      "developerId": "4898984495339363497"
-    },
-    {
-      "packageName": "emoji.quiz.scratch.logo.guess.puzzle",
-      "title": "Emoji Quiz: Scratch and Guess",
-      "titles": {
-        "en": "Emoji Quiz: Scratch and Guess",
-        "es": "Emoji Quiz: rasca y adivina",
-        "de": "Emoji-Quiz: Rubbeln und raten",
-        "fr": "Quiz Emoji : gratte et devine",
-        "it": "Emoji Quiz: Gratta e Indovina",
-        "pt": "Quiz Emoji: Raspe e adivinhe",
-        "nl": "Emoji-quiz: kras en raad",
-        "el": "Emoji Quiz: Ξύστε και μαντέψτε",
-        "pl": "Quiz Emoji: Zdrap i zgadnij",
-        "ru": "Эмодзи-квиз: Сотри и угадай",
-        "ja": "絵文字クイズ：けずって当てよう",
-        "ko": "이모지 퀴즈: 긁고 맞히기"
-      },
-      "iconUrl": "https://play-lh.googleusercontent.com/l5SlZsD7dg0Mn7SeU528Im8kTKI3M7a7ObGjuU2tgvEXpZTp1XiVAE8rFtJWdPUsT4OY71rVtkfo5HRNlNVp",
-      "playUrl": "https://play.google.com/store/apps/details?id=emoji.quiz.scratch.logo.guess.puzzle",
       "developerId": "4898984495339363497"
     },
     {
