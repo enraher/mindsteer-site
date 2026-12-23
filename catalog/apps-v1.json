@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T13:58:44.784Z",
-  "verifiedDate": "2026-12-22",
+  "generatedAt": "2026-12-23T13:45:45.094Z",
+  "verifiedDate": "2026-12-23",
   "referenceCountry": "es",
-  "signature": "e2cf61230faa7299f029a1d69b8a4c731c667cbba86c617bc865384e3d86d898",
+  "signature": "5d1d564e57f1d3db4efe4a72f8fb4452d719dad6d447cbbdae8c19983dc0b0d4",
   "sources": [
     {
       "developerId": "8192983551091354439",
@@ -149,7 +149,7 @@
         "ja": "PrintIT：オリジナルTシャツ作成",
         "ko": "Imprime a tu gusto: camisetas"
       },
-      "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecpha35axMKbGcqVgp0jtfF9r247KUszZgf1XbrT_0zUtVUGlwjF2Hx7abdtLVFoAUv_lUJN_XuKlJnDvhHEVN5g9CjfTzVoU",
+      "iconUrl": "https://play-lh.googleusercontent.com/pcsb/AEecphZqu-IFr32XL_IQ2P_kqxvlu7RNYiXJ-kWlZAq87JrvTaTeDSJR9p423X8Ndi-WaB_G3ga2bjRHRFPApvEB4JjfG7JGO5Q",
       "playUrl": "https://play.google.com/store/apps/details?id=com.enrasoft.printyourtshirt",
       "developerId": "4898984495339363497"
     },
