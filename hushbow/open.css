@@ -1,0 +1,19 @@
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 18px; color: #33161f; font: 18px/1.45 system-ui, sans-serif;
+  background: #c93a25 radial-gradient(circle at 25% 25%, #fbe3d6 0 6px, transparent 7px) 0 0 / 44px 44px; }
+body { background-image: radial-gradient(circle at 11px 11px, #fbe3d6 6px, transparent 7px), radial-gradient(circle at 33px 33px, #f4b12f 6px, transparent 7px); background-size: 44px 44px; }
+main { width: 100%; max-width: 460px; background: #fbf3e7; border-radius: 18px; padding: 26px 24px; text-align: center; overflow-wrap: anywhere; }
+h1 { font: 400 40px/1.15 Georgia, "Times New Roman", serif; margin: 6px 0 12px; }
+#receiver { color: #c93a25; outline: none; }
+p { margin: 8px 0; }
+.lead { font-size: 21px; font-weight: 600; }
+.soft { color: #6f5257; }
+.small { font-size: 15px; margin-top: 18px; }
+#wishbox { background: #d5e2f7; border-radius: 12px; padding: 12px 16px; text-align: start; margin: 14px 0; }
+#wishes, #facts { white-space: pre-line; }
+button { width: 100%; min-height: 54px; margin-top: 16px; border: 0; border-radius: 12px; background: #c93a25; color: #fff; font: 600 19px system-ui, sans-serif; cursor: pointer; }
+button:focus-visible, a:focus-visible { outline: 3px solid #2f4bc7; outline-offset: 3px; }
+a { color: #a92f1d; }
+.envelope { width: 150px; height: 100px; margin: 4px auto 16px; border-radius: 8px; background: linear-gradient(to bottom right, transparent 49.5%, #e09a18 50%, #e09a18 51%, transparent 51.5%) 0 0 / 50% 62% no-repeat,
+  linear-gradient(to bottom left, transparent 49.5%, #e09a18 50%, #e09a18 51%, transparent 51.5%) 100% 0 / 50% 62% no-repeat, #f4b12f; }

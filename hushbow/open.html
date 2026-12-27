@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="no-referrer">
+  <title>Hushbow</title>
+  <link rel="stylesheet" href="open.css">
+</head>
+<body>
+  <main>
+    <section id="closed" hidden>
+      <div class="envelope" aria-hidden="true"></div>
+      <p id="group" class="soft"></p>
+      <h1 id="giver"></h1>
+      <p class="lead" data-t="web_title"></p>
+      <p data-t="web_hint"></p>
+      <button id="open" data-t="open_envelope"></button>
+    </section>
+    <section id="opened" hidden>
+      <p id="gives" class="soft"></p>
+      <h1 id="receiver" tabindex="-1"></h1>
+      <div id="wishbox"><strong data-t="wishes"></strong><p id="wishes"></p></div>
+      <p id="facts"></p>
+      <button id="hide" data-t="hide"></button>
+    </section>
+    <section id="broken" hidden><h1>Hushbow</h1><p data-t="web_broken"></p></section>
+    <noscript><p>JavaScript is needed to open the envelope.</p></noscript>
+    <p class="soft small" data-t="web_local"></p>
+    <p class="small"><a href="https://play.google.com/store/apps/details?id=com.enrasoft.ask.santa" rel="noreferrer">Hushbow</a></p>
+  </main>
+  <script type="module">
+    import strings from './strings.js';
+    import { start } from './open.js';
+    start(strings);
+  </script>
+</body>
+</html>
